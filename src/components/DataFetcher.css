@@ -1,0 +1,56 @@
+.data-container {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  color: #fff;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  width: 500px;
+  margin: 2rem auto;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.data-container h2 {
+  margin-bottom: 1rem;
+}
+
+.data-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.data-container li {
+  background: rgba(255, 255, 255, 0.15);
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.data-container li:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.loading {
+  text-align: center;
+  color: #ffee58;
+  font-style: italic;
+}
+
+.error {
+  color: #ff8a80;
+  text-align: center;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
